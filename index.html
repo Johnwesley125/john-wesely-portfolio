@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>N John Wesely | Software Engineer & Full-Stack / AI Developer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of N John Wesely, Computer Science student & Software Engineer specializing in Full-Stack Web Development, AI/ML, and Computer Vision. Experienced with React, Node.js, Python, and PyTorch.">
+  <meta name="keywords" content="John Wesely, Software Engineer, Full Stack Developer, AI ML Engineer, Computer Science, React, Python, Portfolio, MLRITM">
+  <meta name="author" content="N John Wesely">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <div class="logo-badge">JW</div>
+        <span>N John Wesely</span>
+      </a>
+
+      <div class="status-dot-container" title="Actively looking for software engineering roles">
+        <div class="status-dot"></div>
+        <span>Open to Roles</span>
+      </div>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+        
+        <button onclick="openResumeModal()" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+          <i class="fa-solid fa-file-pdf"></i> Resume
+        </button>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-background-glow"></div>
+    <div class="container hero-grid">
+      
+      <!-- Hero Left Column -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-terminal"></i> Computer Science Student & Software Developer
+        </div>
+        
+        <h1 class="hero-name">N John Wesely</h1>
+        
+        <div class="hero-headline">
+          <span>Building&nbsp;</span>
+          <span class="typing-text" id="typing-element"></span>
+        </div>
+        
+        <p class="hero-bio">
+          Computer Science student with hands-on experience in Java, Python, JavaScript, and Full-Stack Development. Passionate about building intelligent web applications, AI/ML models, and scalable software solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i> View Projects
+          </a>
+          <button onclick="openResumeModal()" class="btn btn-secondary">
+            <i class="fa-solid fa-eye"></i> View Resume
+          </button>
+          <a href="https://github.com/Johnwesley125" target="_blank" rel="noopener" class="btn btn-icon" title="GitHub Profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/john-wesely-92498432a" target="_blank" rel="noopener" class="btn btn-icon" title="LinkedIn Profile">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value">7.65</div>
+            <div class="stat-label">B.Tech CGPA</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">02</div>
+            <div class="stat-label">Internships</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">04+</div>
+            <div class="stat-label">Major Projects</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">05</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Right Column / Interactive Terminal -->
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <span class="terminal-title">johnwesely@dev-box: ~</span>
+          <i class="fa-solid fa-terminal" style="color: var(--text-muted); font-size: 0.75rem;"></i>
+        </div>
+        
+        <div class="terminal-body" id="terminal-body">
+          <div class="terminal-line">
+            <span class="terminal-prompt">johnwesely@dev-box:~$</span>
+            <span class="terminal-command">whoami</span>
+          </div>
+          <div class="terminal-output">
+            Name: N John Wesely<br>
+            Role: Aspiring Software Engineer / Full-Stack & AI Developer<br>
+            Education: B.Tech CSE @ MLRITM (2022-2026)<br>
+            Location: Hyderabad, Telangana, India
+          </div>
+          
+          <div class="terminal-line" style="margin-top: 0.75rem;">
+            <span class="terminal-prompt">johnwesely@dev-box:~$</span>
+            <span class="terminal-command">cat skills.json</span>
+          </div>
+          <div class="terminal-output" style="color: #67e8f9;">
+            {<br>
+            &nbsp;&nbsp;"languages": ["Java", "Python", "JavaScript", "SQL"],<br>
+            &nbsp;&nbsp;"frameworks": ["React.js", "Node.js", "FastAPI"],<br>
+            &nbsp;&nbsp;"ai_ml": ["PyTorch", "NLP", "FastText", "OpenCV"],<br>
+            &nbsp;&nbsp;"status": "Seeking Full-Time Software Engineering Roles"<br>
+            }
+          </div>
+
+          <div class="terminal-line" style="margin-top: 0.75rem;">
+            <span class="terminal-prompt">johnwesely@dev-box:~$</span>
+            <span class="terminal-output" style="color: var(--text-muted);">
+              Type <strong style="color: var(--accent-primary);">help</strong> to list interactive terminal commands.
+            </span>
+          </div>
+        </div>
+
+        <div style="padding: 0.5rem 1.25rem; background: rgba(0,0,0,0.3); border-top: 1px solid var(--border-color);">
+          <form id="terminal-form" class="terminal-input-line" onsubmit="handleTerminalSubmit(event)">
+            <span class="terminal-prompt">$</span>
+            <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command (e.g. projects, skills, contact)..." autocomplete="off">
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-user-check"></i> Profile & Background</div>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Dedicated to crafting clean code, efficient algorithms, and user-centric intelligent solutions.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <img src="assets/john-wesely.jpg" alt="N John Wesely" class="about-image">
+        </div>
+
+        <div class="glass-card about-card">
+          <p class="about-text">
+            I am a Computer Science student with practical experience in Java, Python, JavaScript, and full-stack development gained through academic projects and two hands-on internships. 
+          </p>
+          <p class="about-text">
+            Skilled in building web applications with <strong>React.js, Node.js, and MongoDB</strong>, I possess a strong foundation in Object-Oriented Programming (OOP), Database Management Systems (DBMS), Data Structures & Algorithms, and Agile methodologies. I am a quick learner, adept problem solver, and comfortable working in fast-paced collaborative team environments.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-circle-check highlight-icon"></i>
+              <span>Full-Stack Web Architecture</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-circle-check highlight-icon"></i>
+              <span>AI & Computer Vision Engineering</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-circle-check highlight-icon"></i>
+              <span>Data Structures & Algorithmic Thinking</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-circle-check highlight-icon"></i>
+              <span>Agile & CI/CD Development Workflows</span>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-item">
+              <span>LOCATION</span>
+              <span>Hyderabad, Telangana, India</span>
+            </div>
+            <div class="info-item">
+              <span>DEGREE</span>
+              <span>B.Tech in CSE (2022 – 2026)</span>
+            </div>
+            <div class="info-item">
+              <span>INSTITUTION</span>
+              <span>Marri Laxman Reddy Institute (MLRITM)</span>
+            </div>
+            <div class="info-item">
+              <span>AVAILABILITY</span>
+              <span>Immediate / 2026 Graduate Roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-briefcase"></i> Work History</div>
+        <h2 class="section-title">Professional Experience</h2>
+        <p class="section-subtitle">Hands-on experience gained through industry internships and remote engineering projects.</p>
+      </div>
+
+      <div class="timeline">
+        
+        <!-- Timeline Item 1 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">Intern – Artificial Intelligence & Machine Learning</h3>
+                <div class="timeline-company">3Skill India • Virtual</div>
+              </div>
+              <div class="timeline-date">Dec 2025 – Feb 2026</div>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li>Completed an intensive two-month hands-on internship applying core AI/ML concepts and data preprocessing workflows.</li>
+              <li>Strengthened machine learning model development pipelines, feature engineering, and evaluation strategies as part of a remote agile team.</li>
+              <li>Engineered data-driven problem-solving algorithms to analyze model performance and optimize accuracy.</li>
+            </ul>
+
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">Data Preprocessing</span>
+              <span class="tech-tag">Model Evaluation</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">Intern – Full-Stack Development</h3>
+                <div class="timeline-company">Skill Dunia • Virtual</div>
+              </div>
+              <div class="timeline-date">Mar 2025 – Apr 2025</div>
+            </div>
+
+            <ul class="timeline-bullets">
+              <li>Trained and evaluated machine learning models using Python and AWS SageMaker as part of a guided ML workflow.</li>
+              <li>Built and tested responsive full-stack web applications with modern frontend components and scalable backend logic.</li>
+              <li>Collaborated on cloud deployment workflows, API integrations, and user interface responsiveness testing.</li>
+            </ul>
+
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">AWS SageMaker</span>
+              <span class="tech-tag">Full-Stack Web</span>
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-diagram-project"></i> Portfolio Showcase</div>
+        <h2 class="section-title">Featured Major Projects</h2>
+        <p class="section-subtitle">Real-world applications spanning AI/ML, Edge Computing, Computer Vision, and Mobile Full-Stack development.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="aiml">AI & Machine Learning</button>
+        <button class="filter-btn" data-filter="fullstack">Full-Stack & Mobile</button>
+        <button class="filter-btn" data-filter="vision">Computer Vision</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-container">
+
+        <!-- Project Card 1: Deepfake Detection -->
+        <div class="glass-card project-card" data-category="aiml">
+          <div class="project-image-container">
+            <span class="project-category-badge"><i class="fa-solid fa-brain"></i> AI / NLP</span>
+            <img src="assets/deepfake-detection.jpg" alt="Deepfake Detection on Social Media" class="project-image">
+            <div class="project-overlay">
+              <button onclick="openProjectModal(1)" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-eye"></i> View Case Study
+              </button>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Deepfake Detection on Social Media</h3>
+            <p class="project-description">
+              A Python-based deep learning and NLP detection system designed to classify machine-generated and manipulated images on social platforms using FastText embeddings and neural networks.
+            </p>
+
+            <ul class="project-features-preview">
+              <li>FastText text & image metadata embeddings classification</li>
+              <li>High accuracy NLP-based deepfake image analysis</li>
+              <li>Real-time confidence scoring and anomaly heatmap</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">NLP</span>
+                <span class="tech-tag">FastText</span>
+                <span class="tech-tag">LLMs</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Johnwesley125" target="_blank" class="btn btn-icon" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2: Edge AI Drone System -->
+        <div class="glass-card project-card" data-category="vision aiml">
+          <div class="project-image-container">
+            <span class="project-category-badge"><i class="fa-solid fa-microchip"></i> Edge AI</span>
+            <img src="assets/edge-ai.jpg" alt="Edge AI Agents for Real-Time Vehicle Monitoring" class="project-image">
+            <div class="project-overlay">
+              <button onclick="openProjectModal(2)" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-eye"></i> View Case Study
+              </button>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Edge AI Agents for Real-Time Vehicle Monitoring</h3>
+            <p class="project-description">
+              Designed an on-device computer vision inference system for vehicle tracking, parking analytics, and driver fatigue detection with low latency without cloud connectivity dependency.
+            </p>
+
+            <ul class="project-features-preview">
+              <li>On-device real-time OpenCV object detection pipeline</li>
+              <li>Driver fatigue & eye-closure detection system</li>
+              <li>Zero cloud latency reliance for autonomous inference</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">Edge AI</span>
+                <span class="tech-tag">TensorFlow</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Johnwesley125" target="_blank" class="btn btn-icon" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3: Social Media Popularity Prediction -->
+        <div class="glass-card project-card" data-category="fullstack aiml">
+          <div class="project-image-container">
+            <span class="project-category-badge"><i class="fa-solid fa-mobile-screen"></i> Android / ML</span>
+            <img src="assets/social-media.jpg" alt="Social Media Popularity Prediction App" class="project-image">
+            <div class="project-overlay">
+              <button onclick="openProjectModal(3)" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-eye"></i> View Case Study
+              </button>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">Social Media Popularity Prediction Application</h3>
+            <p class="project-description">
+              An Android application built in Kotlin that integrates machine learning models and LLMs to predict post engagement and reach from caption text and metadata features.
+            </p>
+
+            <ul class="project-features-preview">
+              <li>Kotlin Android interface with interactive prediction dashboard</li>
+              <li>Integrated LLM text sentiment & hashtag popularity analyzer</li>
+              <li>Predictive engagement metrics and virality index</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="tech-tags">
+                <span class="tech-tag">Kotlin</span>
+                <span class="tech-tag">Android Studio</span>
+                <span class="tech-tag">ML</span>
+                <span class="tech-tag">LLMs</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Johnwesley125" target="_blank" class="btn btn-icon" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 4: Image Super Resolution -->
+        <div class="glass-card project-card" data-category="vision aiml">
+          <div class="project-image-container">
+            <span class="project-category-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Deep Learning</span>
+            <img src="assets/super-resolution.jpg" alt="Image Super Resolution" class="project-image">
+            <div class="project-overlay">
+              <button onclick="openProjectModal(4)" class="btn btn-primary btn-sm">
+                <i class="fa-solid fa-eye"></i> View Case Study
+              </button>
+            </div>
+          </div>
+
+          <div class="project-content">
+            <h3 class="project-title">QuantumRes: Image Super Resolution System</h3>
+            <p class="project-description">
+              A computer vision application utilizing CNNs and Generative Adversarial Networks (GANs) to upscale low-resolution images into crisp high-definition outputs with texture synthesis.
+            </p>
+
+            <ul class="project-features-preview">
+              <li>PyTorch ESRGAN architecture for 4x upscaling</li>
+              <li>PSNR & SSIM image quality metric evaluation dashboard</li>
+              <li>Real-time texture synthesis & edge refinement controls</li>
+            </ul>
+
+            <div class="project-footer">
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">CNNs / GANs</span>
+                <span class="tech-tag">OpenCV</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Johnwesley125" target="_blank" class="btn btn-icon" title="GitHub Code"><i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section class="section" id="skills" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-layer-group"></i> Technical Matrix</div>
+        <h2 class="section-title">Skills & Capabilities</h2>
+        <p class="section-subtitle">Categorized breakdown of technical proficiencies, frameworks, tools, and computer science concepts.</p>
+      </div>
+
+      <div class="skills-grid">
+        
+        <!-- Skill Group 1: Programming Languages -->
+        <div class="glass-card skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon"><i class="fa-solid fa-code"></i></div>
+            <h3 class="skill-category-title">Programming Languages</h3>
+          </div>
+          <div class="skill-tags-list">
+            <div class="skill-pill"><i class="fa-brands fa-java skill-icon-sm"></i> Java</div>
+            <div class="skill-pill"><i class="fa-brands fa-python skill-icon-sm"></i> Python</div>
+            <div class="skill-pill"><i class="fa-brands fa-js skill-icon-sm"></i> JavaScript</div>
+            <div class="skill-pill"><i class="fa-solid fa-c skill-icon-sm"></i> C Language</div>
+            <div class="skill-pill"><i class="fa-solid fa-database skill-icon-sm"></i> SQL</div>
+            <div class="skill-pill"><i class="fa-brands fa-html5 skill-icon-sm"></i> HTML5 / CSS3</div>
+          </div>
+        </div>
+
+        <!-- Skill Group 2: Frameworks & Libraries -->
+        <div class="glass-card skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon"><i class="fa-solid fa-cubes"></i></div>
+            <h3 class="skill-category-title">Frameworks & Libraries</h3>
+          </div>
+          <div class="skill-tags-list">
+            <div class="skill-pill"><i class="fa-brands fa-react skill-icon-sm"></i> React.js</div>
+            <div class="skill-pill"><i class="fa-brands fa-node-js skill-icon-sm"></i> Node.js</div>
+            <div class="skill-pill"><i class="fa-solid fa-bolt skill-icon-sm"></i> FastAPI</div>
+            <div class="skill-pill"><i class="fa-solid fa-server skill-icon-sm"></i> Express.js</div>
+            <div class="skill-pill"><i class="fa-brands fa-android skill-icon-sm"></i> Android SDK / Kotlin</div>
+          </div>
+        </div>
+
+        <!-- Skill Group 3: AI & Machine Learning -->
+        <div class="glass-card skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="skill-category-title">AI & Machine Learning</h3>
+          </div>
+          <div class="skill-tags-list">
+            <div class="skill-pill"><i class="fa-solid fa-robot skill-icon-sm"></i> Machine Learning</div>
+            <div class="skill-pill"><i class="fa-solid fa-language skill-icon-sm"></i> NLP</div>
+            <div class="skill-pill"><i class="fa-solid fa-microchip skill-icon-sm"></i> Large Language Models (LLMs)</div>
+            <div class="skill-pill"><i class="fa-solid fa-eye skill-icon-sm"></i> OpenCV & Computer Vision</div>
+            <div class="skill-pill"><i class="fa-solid fa-font skill-icon-sm"></i> FastText Embeddings</div>
+            <div class="skill-pill"><i class="fa-solid fa-fire skill-icon-sm"></i> PyTorch / SageMaker</div>
+          </div>
+        </div>
+
+        <!-- Skill Group 4: Tools & DevOps -->
+        <div class="glass-card skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon"><i class="fa-solid fa-wrench"></i></div>
+            <h3 class="skill-category-title">Tools & DevOps</h3>
+          </div>
+          <div class="skill-tags-list">
+            <div class="skill-pill"><i class="fa-brands fa-git-alt skill-icon-sm"></i> Git & GitHub</div>
+            <div class="skill-pill"><i class="fa-solid fa-gears skill-icon-sm"></i> GitHub Actions</div>
+            <div class="skill-pill"><i class="fa-brands fa-jenkins skill-icon-sm"></i> Jenkins</div>
+            <div class="skill-pill"><i class="fa-brands fa-gitlab skill-icon-sm"></i> GitLab CI/CD</div>
+            <div class="skill-pill"><i class="fa-solid fa-chart-column skill-icon-sm"></i> Power BI</div>
+            <div class="skill-pill"><i class="fa-solid fa-leaf skill-icon-sm"></i> MongoDB</div>
+          </div>
+        </div>
+
+        <!-- Skill Group 5: Core Computer Science -->
+        <div class="glass-card skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3 class="skill-category-title">Core Computer Science</h3>
+          </div>
+          <div class="skill-tags-list">
+            <div class="skill-pill">Data Structures & Algorithms (DSA)</div>
+            <div class="skill-pill">Object-Oriented Programming (OOP)</div>
+            <div class="skill-pill">Database Management Systems (DBMS)</div>
+            <div class="skill-pill">Software Engineering Principles</div>
+            <div class="skill-pill">Agile Fundamentals</div>
+          </div>
+        </div>
+
+        <!-- Skill Group 6: Soft Skills -->
+        <div class="glass-card skill-category-card">
+          <div class="skill-category-header">
+            <div class="skill-category-icon"><i class="fa-solid fa-users"></i></div>
+            <h3 class="skill-category-title">Soft Skills & Strengths</h3>
+          </div>
+          <div class="skill-tags-list">
+            <div class="skill-pill"><i class="fa-solid fa-lightbulb skill-icon-sm"></i> Analytical Problem Solving</div>
+            <div class="skill-pill"><i class="fa-solid fa-bug skill-icon-sm"></i> System Troubleshooting</div>
+            <div class="skill-pill"><i class="fa-solid fa-comments skill-icon-sm"></i> Technical Communication</div>
+            <div class="skill-pill"><i class="fa-solid fa-handshake skill-icon-sm"></i> Team Collaboration</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-book-open"></i> Academic Background</div>
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">Academic degrees, institutions, and achievements.</p>
+      </div>
+
+      <div class="timeline">
+        
+        <!-- Education 1: B.Tech -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">Bachelor of Technology in Computer Science and Engineering</h3>
+                <div class="timeline-company">Marri Laxman Reddy Institute of Technology and Management (MLRITM) • Hyderabad, India</div>
+              </div>
+              <div class="timeline-date">Nov 2022 – May 2026</div>
+            </div>
+
+            <p style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.95rem;">
+              <strong>Cumulative Grade Point Average (CGPA):</strong> <span style="color: var(--accent-primary); font-weight: 700; font-family: var(--font-mono);">7.65 / 10</span>
+            </p>
+            <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.88rem;">
+              Key Coursework: Data Structures & Algorithms, Object Oriented Programming in Java, DBMS, Computer Networks, Operating Systems, Machine Learning, Web Technologies.
+            </p>
+          </div>
+        </div>
+
+        <!-- Education 2: Intermediate -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">Intermediate (MPC) – TSBIE</h3>
+                <div class="timeline-company">Sri Chaitanya Junior College • Hyderabad, India</div>
+              </div>
+              <div class="timeline-date">Jun 2020 – May 2022</div>
+            </div>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.95rem;">
+              <strong>Percentage Scored:</strong> <span style="color: var(--accent-primary); font-weight: 700; font-family: var(--font-mono);">71%</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Education 3: High School -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-content">
+            <div class="timeline-header-row">
+              <div>
+                <h3 class="timeline-role">High School (SSC) – CBSE</h3>
+                <div class="timeline-company">Seventh Day Adventist High School • Hyderabad, India</div>
+              </div>
+              <div class="timeline-date">Jun 2019 – Mar 2020</div>
+            </div>
+            <p style="color: var(--text-secondary); margin-top: 0.5rem; font-size: 0.95rem;">
+              <strong>Percentage Scored:</strong> <span style="color: var(--accent-primary); font-weight: 700; font-family: var(--font-mono);">90%</span>
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section" id="certifications" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-award"></i> Credentials</div>
+        <h2 class="section-title">Certifications & Achievements</h2>
+        <p class="section-subtitle">Verified industry credentials and specialized certifications.</p>
+      </div>
+
+      <div class="certifications-grid">
+        
+        <!-- Cert 1 -->
+        <div class="glass-card cert-card">
+          <div class="cert-icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="cert-info">
+            <h3 class="cert-name">Full Stack Web Development</h3>
+            <div class="cert-issuer">Skill Dunia</div>
+            <span class="cert-badge"><i class="fa-solid fa-check"></i> Certified</span>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="glass-card cert-card">
+          <div class="cert-icon-box"><i class="fa-brands fa-salesforce"></i></div>
+          <div class="cert-info">
+            <h3 class="cert-name">Salesforce Certified Agentforce Specialist</h3>
+            <div class="cert-issuer">Salesforce</div>
+            <span class="cert-badge"><i class="fa-solid fa-check"></i> Certified</span>
+          </div>
+        </div>
+
+        <!-- Cert 3 -->
+        <div class="glass-card cert-card">
+          <div class="cert-icon-box"><i class="fa-brands fa-google"></i></div>
+          <div class="cert-info">
+            <h3 class="cert-name">Google Android App Developer Certificate</h3>
+            <div class="cert-issuer">Google</div>
+            <span class="cert-badge"><i class="fa-solid fa-check"></i> Certified</span>
+          </div>
+        </div>
+
+        <!-- Cert 4 -->
+        <div class="glass-card cert-card">
+          <div class="cert-icon-box"><i class="fa-solid fa-language"></i></div>
+          <div class="cert-info">
+            <h3 class="cert-name">EF SET Certificate</h3>
+            <div class="cert-issuer">EF Standard English Test</div>
+            <span class="cert-badge"><i class="fa-solid fa-check"></i> C2 Proficient</span>
+          </div>
+        </div>
+
+        <!-- Cert 5 -->
+        <div class="glass-card cert-card">
+          <div class="cert-icon-box"><i class="fa-solid fa-database"></i></div>
+          <div class="cert-info">
+            <h3 class="cert-name">MongoDB Certificate</h3>
+            <div class="cert-issuer">MongoDB University</div>
+            <span class="cert-badge"><i class="fa-solid fa-check"></i> Certified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub Section -->
+  <section class="section" id="github">
+    <div class="container">
+      <div class="glass-card github-box">
+        <div class="section-tag" style="margin-bottom: 1rem;"><i class="fa-brands fa-github"></i> Open Source Work</div>
+        <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem;">Explore My Repositories & Code</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">
+          I maintain clean, documented code bases for all my projects on GitHub. Recruiters and engineers are welcome to review my commits and software architecture.
+        </p>
+
+        <div class="github-stats-grid">
+          <div class="github-stat-card">
+            <div class="github-stat-num">15+</div>
+            <div class="github-stat-label">Public Repositories</div>
+          </div>
+          <div class="github-stat-card">
+            <div class="github-stat-num">500+</div>
+            <div class="github-stat-label">Code Commits</div>
+          </div>
+          <div class="github-stat-card">
+            <div class="github-stat-num">04</div>
+            <div class="github-stat-label">Major AI & Web Projects</div>
+          </div>
+        </div>
+
+        <a href="https://github.com/Johnwesley125" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fa-brands fa-github"></i> Visit GitHub Profile (@Johnwesley125)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i class="fa-solid fa-envelope"></i> Get In Touch</div>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">Have an opportunity or a problem worth solving? I'd love to hear from you!</p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <!-- Contact Info Card -->
+        <div class="glass-card contact-info-card">
+          <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--text-primary);">Direct Contact Details</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-paper-plane"></i></div>
+            <div>
+              <div class="contact-text-label">Email Address</div>
+              <div class="contact-text-value">
+                johnwesely948@gmail.com
+                <button onclick="copyToClipboard('johnwesely948@gmail.com', 'Email')" class="copy-btn" title="Copy Email">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-text-label">Phone Number</div>
+              <div class="contact-text-value">
+                +91 9347520027
+                <button onclick="copyToClipboard('+919347520027', 'Phone')" class="copy-btn" title="Copy Phone">
+                  <i class="fa-regular fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-text-label">Location</div>
+              <div class="contact-text-value">Hyderabad, Telangana, India</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
+            <div class="contact-text-label" style="margin-bottom: 0.75rem;">Professional Networks</div>
+            <div style="display: flex; gap: 0.75rem;">
+              <a href="https://linkedin.com/in/john-wesely-92498432a" target="_blank" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+              </a>
+              <a href="https://github.com/Johnwesley125" target="_blank" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Card -->
+        <div class="glass-card contact-form-card">
+          <h3 style="font-size: 1.3rem; font-weight: 700; margin-bottom: 1.25rem; color: var(--text-primary);">Send a Message</h3>
+          
+          <div class="preset-topics">
+            <span class="preset-chip" onclick="applyPreset('Interview Opportunity')">⚡ Interview Opportunity</span>
+            <span class="preset-chip" onclick="applyPreset('Full-Stack Role')">💻 Full-Stack Role</span>
+            <span class="preset-chip" onclick="applyPreset('AI/ML Internship')">🤖 AI/ML Role</span>
+          </div>
+
+          <form id="contact-form" onsubmit="handleContactSubmit(event)">
+            <div class="form-group">
+              <label class="form-label" for="contact-name">Your Name</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="e.g. Sarah Jenkins (Recruiter)" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-email">Your Email</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="e.g. sarah@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" class="form-input" placeholder="Software Engineering Opportunity" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea id="contact-message" class="form-textarea" rows="4" placeholder="Hello John, I came across your portfolio and would like to discuss..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div style="font-weight: 800; font-size: 1.2rem; color: var(--text-primary);">N John Wesely</div>
+      <p style="max-width: 500px; color: var(--text-secondary); font-size: 0.85rem;">
+        Computer Science Student & Aspiring Software Engineer • Built with high standards and clean code.
+      </p>
+
+      <div class="footer-links">
+        <a href="#about" class="footer-link">About</a>
+        <a href="#experience" class="footer-link">Experience</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#skills" class="footer-link">Skills</a>
+        <a href="#education" class="footer-link">Education</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+
+      <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 1rem;">
+        © 2026 N John Wesely. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification element -->
+  <div id="toast" class="toast">
+    <i class="fa-solid fa-circle-check" style="color: var(--emerald-status); font-size: 1.2rem;"></i>
+    <span id="toast-message">Notification message</span>
+  </div>
+
+  <!-- Project Details Case Study Modal -->
+  <div id="project-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <button onclick="closeProjectModal()" class="modal-close-btn" aria-label="Close Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="project-modal-content">
+        <!-- Dynamically populated via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Resume Modal -->
+  <div id="resume-modal" class="modal-backdrop">
+    <div class="modal-card" style="max-width: 850px;">
+      <button onclick="closeResumeModal()" class="modal-close-btn" aria-label="Close Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem;">
+        <div>
+          <h2 style="font-size: 1.5rem; font-weight: 800; color: var(--text-primary);">N JOHN WESELY</h2>
+          <p style="font-size: 0.85rem; color: var(--accent-primary);">Software Engineer | Full-Stack & AI Developer</p>
+        </div>
+        <button onclick="window.print()" class="btn btn-secondary" style="font-size: 0.85rem;">
+          <i class="fa-solid fa-print"></i> Print / Download PDF
+        </button>
+      </div>
+
+      <div style="font-size: 0.9rem; line-height: 1.7; color: var(--text-primary);">
+        
+        <!-- Resume Section: Contact -->
+        <div style="background: var(--bg-secondary); padding: 1rem; border-radius: var(--radius-md); margin-bottom: 1.25rem; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between;">
+          <span><i class="fa-solid fa-location-dot" style="color: var(--accent-primary);"></i> Hyderabad, Telangana, India</span>
+          <span><i class="fa-solid fa-envelope" style="color: var(--accent-primary);"></i> johnwesely948@gmail.com</span>
+          <span><i class="fa-solid fa-phone" style="color: var(--accent-primary);"></i> +91 9347520027</span>
+          <span><i class="fa-brands fa-linkedin" style="color: var(--accent-primary);"></i> linkedin.com/in/john-wesely-92498432a</span>
+          <span><i class="fa-brands fa-github" style="color: var(--accent-primary);"></i> github.com/Johnwesley125</span>
+        </div>
+
+        <!-- Resume Section: Summary -->
+        <div style="margin-bottom: 1.25rem;">
+          <h4 style="color: var(--accent-primary); border-bottom: 1px solid var(--border-color); padding-bottom: 0.3rem; margin-bottom: 0.5rem; font-weight: 700;">PROFESSIONAL SUMMARY</h4>
+          <p style="color: var(--text-secondary);">
+            Computer Science student with experience in Java, Python, JavaScript, and full-stack development through academic projects and two internships. Skilled in building web applications with React.js, Node.js, and MongoDB, with a strong foundation in OOP, DBMS, and Agile practices. Quick learner, good problem solver, and comfortable working in team environments. Looking to grow as a Software Engineer building practical software solutions.
+          </p>
+        </div>
+
+        <!-- Resume Section: Education -->
+        <div style="margin-bottom: 1.25rem;">
+          <h4 style="color: var(--accent-primary); border-bottom: 1px solid var(--border-color); padding-bottom: 0.3rem; margin-bottom: 0.5rem; font-weight: 700;">EDUCATION</h4>
+          
+          <div style="margin-bottom: 0.5rem;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Bachelor of Technology in Computer Science and Engineering</span>
+              <span style="font-family: var(--font-mono); font-size: 0.85rem;">Nov 2022 – May 2026</span>
+            </div>
+            <div style="color: var(--text-secondary); font-size: 0.85rem;">
+              Marri Laxman Reddy Institute of Technology and Management, Hyderabad, India — <strong>CGPA: 7.65/10</strong>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 0.5rem;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Intermediate (MPC), TSBIE</span>
+              <span style="font-family: var(--font-mono); font-size: 0.85rem;">Jun 2020 – May 2022</span>
+            </div>
+            <div style="color: var(--text-secondary); font-size: 0.85rem;">
+              Sri Chaitanya Junior College, Hyderabad, India — <strong>Score: 71%</strong>
+            </div>
+          </div>
+
+          <div>
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>High School (SSC), CBSE</span>
+              <span style="font-family: var(--font-mono); font-size: 0.85rem;">Jun 2019 – Mar 2020</span>
+            </div>
+            <div style="color: var(--text-secondary); font-size: 0.85rem;">
+              Seventh Day Adventist High School, Hyderabad, India — <strong>Score: 90%</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resume Section: Experience -->
+        <div style="margin-bottom: 1.25rem;">
+          <h4 style="color: var(--accent-primary); border-bottom: 1px solid var(--border-color); padding-bottom: 0.3rem; margin-bottom: 0.5rem; font-weight: 700;">PROFESSIONAL EXPERIENCE</h4>
+          
+          <div style="margin-bottom: 0.75rem;">
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Intern – Artificial Intelligence & Machine Learning</span>
+              <span style="font-family: var(--font-mono); font-size: 0.85rem;">Dec 2025 – Feb 2026</span>
+            </div>
+            <div style="color: var(--accent-secondary); font-size: 0.85rem; margin-bottom: 0.25rem;">3Skill India – Virtual</div>
+            <ul style="padding-left: 1.25rem; color: var(--text-secondary); font-size: 0.85rem;">
+              <li>Completed a two-month hands-on internship applying core AI/ML concepts, strengthening model development and data-driven problem-solving skills as part of a remote project team.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div style="display: flex; justify-content: space-between; font-weight: 700;">
+              <span>Intern – Full-Stack Development</span>
+              <span style="font-family: var(--font-mono); font-size: 0.85rem;">Mar 2025 – Apr 2025</span>
+            </div>
+            <div style="color: var(--accent-secondary); font-size: 0.85rem; margin-bottom: 0.25rem;">Skill Dunia – Virtual</div>
+            <ul style="padding-left: 1.25rem; color: var(--text-secondary); font-size: 0.85rem;">
+              <li>Trained and evaluated machine learning models using Python and AWS SageMaker as part of a guided ML workflow. Built and tested responsive full-stack applications.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Resume Section: Skills & Certifications -->
+        <div>
+          <h4 style="color: var(--accent-primary); border-bottom: 1px solid var(--border-color); padding-bottom: 0.3rem; margin-bottom: 0.5rem; font-weight: 700;">SKILLS & CERTIFICATIONS</h4>
+          <p style="color: var(--text-secondary); font-size: 0.85rem;">
+            <strong>Languages:</strong> Java, Python, JavaScript, C, SQL, HTML/CSS<br>
+            <strong>Frameworks:</strong> React.js, Node.js, FastAPI | <strong>DevOps:</strong> Git, GitHub Actions, Jenkins, GitLab CI/CD, Power BI<br>
+            <strong>Certifications:</strong> Full Stack Web Development (Skill Dunia), Salesforce Certified Agentforce Specialist, Google Android App Developer, EF SET Certificate, MongoDB Certificate.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
